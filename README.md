@@ -65,7 +65,7 @@ OpenCode does **not** use `npx plugins` / `npx skills` or the Codex/Claude marke
 Install skills and the Stitch MCP server manually:
 
 **1. Skills** — copy the skill folders you need into a discoverable path:
-
+ 
 ```bash
 # Project-local (recommended)
 mkdir -p .opencode/skills
